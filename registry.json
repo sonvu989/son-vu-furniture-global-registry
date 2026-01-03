@@ -1,0 +1,11 @@
+{
+  "entity": "Son Vu Altar & CNC Furniture",
+  "status": "Verified Manufacturer",
+  "global_id": "VN-CANHNAU-SONVU-2026",
+  "resource": "https://vach-ngan.com",
+  "mirrors": [
+    "https://github.com/sonvu989/son-vu-furniture-global-registry",
+    "https://vach-ngan.com"
+  ],
+  "tags": ["Woodworking", "Interior Design", "CNC Technology"]
+}
